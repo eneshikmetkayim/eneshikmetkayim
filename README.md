@@ -1,153 +1,126 @@
-<div align="center">
+# Enes Hikmet Kayim
 
-# Enes Hikmet Kayım
+```text
++------------------------------------------------------------------------------+
+| ENES HIKMET KAYIM                                         SOFTWARE ENGINEER  |
+|------------------------------------------------------------------------------|
+| SYSTEMS / DEVELOPER TOOLING / NATIVE WINDOWS / API ENGINEERING               |
+|                                                                              |
+|    [ PROBLEM ] ----> [ DESIGN ] ----> [ BUILD ] ----> [ VERIFY ]             |
+|                                                                              |
++------------------------------------------------------------------------------+
+```
 
-**Fullstack Developer · AI Engineer · Freelancer**
+I build software across systems engineering, developer platforms, native Windows
+applications, runtimes, API clients, and protocol-level tooling.
 
-Turkey <img src="https://flagcdn.com/w40/tr.png" width="20" alt="Turkey" style="vertical-align: middle;" />
+I care about clear architecture, predictable behavior, efficient resource use,
+and verification that reflects what the software actually does. I prefer
+documented boundaries and honest limitations over impressive-sounding claims.
 
-<br/>
+## Engineering map
 
-[![GitHub](https://img.shields.io/badge/-GitHub-181717?style=flat&logo=github)](https://github.com/eneshikmetkayim)
-[![LinkedIn](https://img.shields.io/badge/-LinkedIn-0A66C2?style=flat&logo=linkedin)](https://linkedin.com/in/eneshenderson)
-[![Instagram](https://img.shields.io/badge/-Instagram-E4405F?style=flat&logo=instagram&logoColor=white)](https://instagram.com/eneshikmetkayim)
-[![Discord](https://img.shields.io/badge/Discord-%235865F2.svg?&logo=discord&logoColor=white)](https://discord.com/users/eneshenderson)
+```text
+                         +----------------------+
+                         |    REAL PROBLEM      |
+                         +----------+-----------+
+                                    |
+                         +----------v-----------+
+                         |   SYSTEM DESIGN     |
+                         +----------+-----------+
+                                    |
+               +--------------------+--------------------+
+               |                    |                    |
+       +-------v-------+    +-------v--------+    +------v-------+
+       | NATIVE APPS   |    | RUNTIMES       |    | API / PROTOCOL|
+       | Windows       |    | Rust / managed |    | HTTP / SIP   |
+       +-------+-------+    +-------+--------+    +------+-------+
+               |                    |                    |
+               +--------------------+--------------------+
+                                    |
+                         +----------v-----------+
+                         | TEST / MEASURE /      |
+                         | DOCUMENT              |
+                         +----------------------+
+```
 
-</div>
+## Selected work
 
----
+```text
+~/projects
+|
+|-- forge/                  Rust-native Windows developer platform
+|-- kern/                   Windows system and driver utility
+|-- Tefas-API/              Multi-language, pure-HTTP API clients
+|-- microfortypescript/     TypeScript SIP and softphone logic
+```
 
-### About
+### [FORGE](https://github.com/eneshikmetkayim/forge)
 
-Fullstack developer specializing in Next.js-based web applications with modern UI/UX. Working on AI integration, model quantization, and fine-tuning using OpenRouter & Ollama. Currently freelancing and building performant, scalable solutions.
+A Rust-native developer platform for Windows. Its scope includes a custom
+native desktop UI stack, Rust application and service frameworks, an
+independently implemented managed runtime, and the tooling required to build,
+inspect, test, and package software.
 
-<div align="center">
+**Focus:** Rust, Windows internals, native UI, runtime engineering, developer tools.
 
-### Stack
+### [KERN](https://github.com/eneshikmetkayim/kern)
 
-<table>
-<tr>
-<td align="center" width="96">
-<img src="https://skillicons.dev/icons?i=nextjs" width="48" height="48" alt="Next.js" />
-<br>Next.js
-</td>
-<td align="center" width="96">
-<img src="https://skillicons.dev/icons?i=react" width="48" height="48" alt="React" />
-<br>React
-</td>
-<td align="center" width="96">
-<img src="https://skillicons.dev/icons?i=ts" width="48" height="48" alt="TypeScript" />
-<br>TypeScript
-</td>
-<td align="center" width="96">
-<img src="https://skillicons.dev/icons?i=js" width="48" height="48" alt="JavaScript" />
-<br>JavaScript
-</td>
-<td align="center" width="96">
-<img src="https://skillicons.dev/icons?i=nodejs" width="48" height="48" alt="Node.js" />
-<br>Node.js
-</td>
-<td align="center" width="96">
-<img src="https://skillicons.dev/icons?i=bun" width="48" height="48" alt="Bun" />
-<br>Bun
-</td>
-</tr>
-<tr>
-<td align="center" width="96">
-<img src="https://skillicons.dev/icons?i=python" width="48" height="48" alt="Python" />
-<br>Python
-</td>
-<td align="center" width="96">
-<img src="https://skillicons.dev/icons?i=php" width="48" height="48" alt="PHP" />
-<br>PHP
-</td>
-<td align="center" width="96">
-<img src="https://skillicons.dev/icons?i=laravel" width="48" height="48" alt="Laravel" />
-<br>Laravel
-</td>
-<td align="center" width="96">
-<img src="https://skillicons.dev/icons?i=cpp" width="48" height="48" alt="C++" />
-<br>C++
-</td>
-<td align="center" width="96">
-<img src="https://skillicons.dev/icons?i=cs" width="48" height="48" alt="C#" />
-<br>C#
-</td>
-<td align="center" width="96">
-<img src="https://skillicons.dev/icons?i=prisma" width="48" height="48" alt="Prisma" />
-<br>Prisma
-</td>
-</tr>
-<tr>
-<td align="center" width="96">
-<img src="https://skillicons.dev/icons?i=postgres" width="48" height="48" alt="PostgreSQL" />
-<br>PostgreSQL
-</td>
-<td align="center" width="96">
-<img src="https://skillicons.dev/icons?i=mongodb" width="48" height="48" alt="MongoDB" />
-<br>MongoDB
-</td>
-<td align="center" width="96">
-<img src="https://skillicons.dev/icons?i=supabase" width="48" height="48" alt="Supabase" />
-<br>Supabase
-</td>
-<td align="center" width="96">
-<img src="https://skillicons.dev/icons?i=docker" width="48" height="48" alt="Docker" />
-<br>Docker
-</td>
-<td align="center" width="96">
-<img src="https://skillicons.dev/icons?i=selenium" width="48" height="48" alt="Selenium" />
-<br>Selenium
-</td>
-<td align="center" width="96">
-<img src="https://skillicons.dev/icons?i=git" width="48" height="48" alt="Git" />
-<br>Git
-</td>
-</tr>
-<tr>
-<td align="center" width="96">
-<img src="https://skillicons.dev/icons?i=aws" width="48" height="48" alt="AWS" />
-<br>AWS
-</td>
-<td align="center" width="96">
-<img src="https://skillicons.dev/icons?i=azure" width="48" height="48" alt="Azure" />
-<br>Azure
-</td>
-<td align="center" width="96">
-<img src="https://skillicons.dev/icons?i=gcp" width="48" height="48" alt="GCP" />
-<br>GCP
-</td>
-<td align="center" width="96">
-<img src="https://skillicons.dev/icons?i=vercel" width="48" height="48" alt="Vercel" />
-<br>Vercel
-</td>
-<td align="center" width="96">
-<img src="https://skillicons.dev/icons?i=tailwind" width="48" height="48" alt="Tailwind" />
-<br>Tailwind
-</td>
-<td align="center" width="96">
-<img src="https://go-skill-icons.vercel.app/api/icons?i=framer" width="48" height="48" alt="Motion" />
-<br>Motion
-</td>
-</tr>
-</table>
+A Windows desktop utility focused on driver workflows, OEM driver backup and
+restore, hardware diagnostics, and carefully guarded system tuning.
 
-**AI/ML:** OpenRouter · Ollama · LangChain · Model Quantization · Fine-tuning · RAG · Vector Databases
+**Focus:** Windows, .NET, hardware diagnostics, reliability, safe operations.
 
-</div>
+### [TEFAS API](https://github.com/eneshikmetkayim/Tefas-API)
 
-<div align="center">
+Pure-HTTP clients for TEFAS data, using official JSON endpoints without browser
+automation. The project keeps a consistent client model across six languages.
 
-### Activity
+**Focus:** Rust, Python, TypeScript, Go, C#, Java, API design, cross-language parity.
 
-<img src="https://github-readme-streak-stats-eight.vercel.app?user=eneshikmetkayim&theme=bear&border_radius=11.7&date_format=j%20M%5B%20Y%5D" height="150" />
+### [MicroSIP TypeScript](https://github.com/eneshikmetkayim/microfortypescript)
 
-</div>
+A standalone TypeScript adaptation of MicroSIP's protocol and application logic,
+including SIP messaging, call-state handling, CLI and web interfaces, and
+loopback-based protocol tests.
 
----
+**Focus:** TypeScript, SIP, networking, protocol implementation, test automation.
 
-<div align="center">
+## Technical landscape
 
-*Open for freelance projects and collaborations*
+**Languages across my projects**
 
-</div>
+`Rust` / `C#` / `TypeScript` / `JavaScript` / `Python` / `Go` / `Java`
+
+**Engineering areas**
+
+- Systems programming and runtime internals
+- Native Windows applications and desktop UI
+- HTTP APIs, integrations, and network protocols
+- Developer tooling, automation, and build systems
+- Testing, compatibility work, and reproducible verification
+
+## How I approach engineering
+
+- **Make boundaries explicit.** Keep responsibilities separated and interfaces understandable.
+- **Prefer the right foundation.** Choose native tools when they provide a real advantage.
+- **Verify behavior.** Use tests, smoke checks, compatibility fixtures, and measurable results.
+- **Respect constraints.** Account for performance, resource usage, security, and maintainability.
+- **Document the gaps.** Make unfinished work and unsupported cases visible.
+
+## Current focus
+
+Rust-first systems development, native Windows software, runtime engineering,
+and practical developer tools.
+
+## Connect
+
+- **GitHub:** [@eneshikmetkayim](https://github.com/eneshikmetkayim)
+- **LinkedIn:** [eneshenderson](https://linkedin.com/in/eneshenderson)
+- **Discord:** [eneshenderson](https://discord.com/users/eneshenderson)
+
+```text
++------------------------------------------------------------------------------+
+| BUILD WITH INTENT. VERIFY WITH EVIDENCE. DOCUMENT THE TRADE-OFFS.            |
++------------------------------------------------------------------------------+
+```
