@@ -6,7 +6,7 @@
 <a href="https://github.com/eneshikmetkayim/Tefas-API"><picture><source media="(prefers-color-scheme: dark)" srcset="./tefas-dark.svg"/><img src="./tefas-light.svg" width="49%" alt="Tefas-API: TEFAS fund data over pure HTTP"/></picture></a>
 <a href="https://github.com/eneshikmetkayim/microfortypescript"><picture><source media="(prefers-color-scheme: dark)" srcset="./sip-dark.svg"/><img src="./sip-light.svg" width="49%" alt="microfortypescript: MicroSIP logic in TypeScript"/></picture></a>
 
-[LinkedIn](https://linkedin.com/in/eneshenderson) · [Discord](https://discord.com/users/eneshenderson)
+[LinkedIn](https://linkedin.com/in/eneshenderson) · [Discord](https://discord.com/users/eneshenderson) · [Instagram](https://www.instagram.com/eneshikmetkayim/)
 </div>
 
 <div align="center">
