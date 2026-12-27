@@ -12,6 +12,17 @@
 </div>
 
 <div align="center">
+  <pre>
+ _____   _   _   _____    ____
+| ____| | \\ | | | ____|  / ___|
+|  _|   |  \\| | |  _|    \\___ \\
+| |___  | |\\  | | |___    ___) |
+|_____| |_| \\_| |_____|  |____/
+       H I K M E T   K A Y I M
+  </pre>
+</div>
+
+<div align="center">
   <table>
     <tr>
       <td align="center">
