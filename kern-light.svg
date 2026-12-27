@@ -1,0 +1,152 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="190" viewBox="0 0 420 190" font-family="Consolas,Menlo,'DejaVu Sans Mono',monospace" font-size="14">
+<style>.f{opacity:0;animation:f 4.8s steps(1) infinite}@keyframes f{0%{opacity:1}4.167%,100%{opacity:0}}</style>
+<rect x=".5" y=".5" width="419" height="189" rx="10" fill="#ffffff" stroke="#d8cdee"/>
+<text x="18.0" y="28" fill="#8b2cf5" xml:space="preserve" textLength="33.6" lengthAdjust="spacingAndGlyphs" font-weight="bold" stroke="#000" stroke-width="1.8" stroke-linejoin="round" paint-order="stroke">kern</text>
+<text x="362.0" y="28" fill="#655d7a" xml:space="preserve" textLength="25.2" lengthAdjust="spacingAndGlyphs" >★ 1</text>
+<text x="18.0" y="50" fill="#1f1b2e" xml:space="preserve" textLength="277.2" lengthAdjust="spacingAndGlyphs" >Windows system and driver utility</text>
+<g class="f" style="animation-delay:0.00s">
+<text x="18.0" y="82" fill="#8b2cf5" xml:space="preserve" textLength="310.8" lengthAdjust="spacingAndGlyphs" >&gt; drivers  [........................]</text>
+<text x="18.0" y="101" fill="#8b2cf5" xml:space="preserve" textLength="310.8" lengthAdjust="spacingAndGlyphs" >  backup   [........................]</text>
+<text x="18.0" y="120" fill="#8b2cf5" xml:space="preserve" textLength="310.8" lengthAdjust="spacingAndGlyphs" >  hardware [........................]</text>
+<text x="18.0" y="139" fill="#8b2cf5" xml:space="preserve" textLength="310.8" lengthAdjust="spacingAndGlyphs" >  tuning   [........................]</text>
+</g>
+<g class="f" style="animation-delay:0.20s">
+<text x="18.0" y="82" fill="#8b2cf5" xml:space="preserve" textLength="310.8" lengthAdjust="spacingAndGlyphs" >&gt; drivers  [####....................]</text>
+<text x="18.0" y="101" fill="#8b2cf5" xml:space="preserve" textLength="310.8" lengthAdjust="spacingAndGlyphs" >  backup   [........................]</text>
+<text x="18.0" y="120" fill="#8b2cf5" xml:space="preserve" textLength="310.8" lengthAdjust="spacingAndGlyphs" >  hardware [........................]</text>
+<text x="18.0" y="139" fill="#8b2cf5" xml:space="preserve" textLength="310.8" lengthAdjust="spacingAndGlyphs" >  tuning   [........................]</text>
+</g>
+<g class="f" style="animation-delay:0.40s">
+<text x="18.0" y="82" fill="#8b2cf5" xml:space="preserve" textLength="310.8" lengthAdjust="spacingAndGlyphs" >&gt; drivers  [########................]</text>
+<text x="18.0" y="101" fill="#8b2cf5" xml:space="preserve" textLength="310.8" lengthAdjust="spacingAndGlyphs" >  backup   [........................]</text>
+<text x="18.0" y="120" fill="#8b2cf5" xml:space="preserve" textLength="310.8" lengthAdjust="spacingAndGlyphs" >  hardware [........................]</text>
+<text x="18.0" y="139" fill="#8b2cf5" xml:space="preserve" textLength="310.8" lengthAdjust="spacingAndGlyphs" >  tuning   [........................]</text>
+</g>
+<g class="f" style="animation-delay:0.60s">
+<text x="18.0" y="82" fill="#8b2cf5" xml:space="preserve" textLength="310.8" lengthAdjust="spacingAndGlyphs" >&gt; drivers  [############............]</text>
+<text x="18.0" y="101" fill="#8b2cf5" xml:space="preserve" textLength="310.8" lengthAdjust="spacingAndGlyphs" >  backup   [........................]</text>
+<text x="18.0" y="120" fill="#8b2cf5" xml:space="preserve" textLength="310.8" lengthAdjust="spacingAndGlyphs" >  hardware [........................]</text>
+<text x="18.0" y="139" fill="#8b2cf5" xml:space="preserve" textLength="310.8" lengthAdjust="spacingAndGlyphs" >  tuning   [........................]</text>
+</g>
+<g class="f" style="animation-delay:0.80s">
+<text x="18.0" y="82" fill="#8b2cf5" xml:space="preserve" textLength="310.8" lengthAdjust="spacingAndGlyphs" >&gt; drivers  [################........]</text>
+<text x="18.0" y="101" fill="#8b2cf5" xml:space="preserve" textLength="310.8" lengthAdjust="spacingAndGlyphs" >  backup   [........................]</text>
+<text x="18.0" y="120" fill="#8b2cf5" xml:space="preserve" textLength="310.8" lengthAdjust="spacingAndGlyphs" >  hardware [........................]</text>
+<text x="18.0" y="139" fill="#8b2cf5" xml:space="preserve" textLength="310.8" lengthAdjust="spacingAndGlyphs" >  tuning   [........................]</text>
+</g>
+<g class="f" style="animation-delay:1.00s">
+<text x="18.0" y="82" fill="#8b2cf5" xml:space="preserve" textLength="310.8" lengthAdjust="spacingAndGlyphs" >&gt; drivers  [####################....]</text>
+<text x="18.0" y="101" fill="#8b2cf5" xml:space="preserve" textLength="310.8" lengthAdjust="spacingAndGlyphs" >  backup   [........................]</text>
+<text x="18.0" y="120" fill="#8b2cf5" xml:space="preserve" textLength="310.8" lengthAdjust="spacingAndGlyphs" >  hardware [........................]</text>
+<text x="18.0" y="139" fill="#8b2cf5" xml:space="preserve" textLength="310.8" lengthAdjust="spacingAndGlyphs" >  tuning   [........................]</text>
+</g>
+<g class="f" style="animation-delay:1.20s">
+<text x="18.0" y="82" fill="#8b2cf5" xml:space="preserve" textLength="310.8" lengthAdjust="spacingAndGlyphs" >  drivers  [########################]</text>
+<text x="18.0" y="101" fill="#8b2cf5" xml:space="preserve" textLength="310.8" lengthAdjust="spacingAndGlyphs" >&gt; backup   [........................]</text>
+<text x="18.0" y="120" fill="#8b2cf5" xml:space="preserve" textLength="310.8" lengthAdjust="spacingAndGlyphs" >  hardware [........................]</text>
+<text x="18.0" y="139" fill="#8b2cf5" xml:space="preserve" textLength="310.8" lengthAdjust="spacingAndGlyphs" >  tuning   [........................]</text>
+</g>
+<g class="f" style="animation-delay:1.40s">
+<text x="18.0" y="82" fill="#8b2cf5" xml:space="preserve" textLength="310.8" lengthAdjust="spacingAndGlyphs" >  drivers  [########################]</text>
+<text x="18.0" y="101" fill="#8b2cf5" xml:space="preserve" textLength="310.8" lengthAdjust="spacingAndGlyphs" >&gt; backup   [####....................]</text>
+<text x="18.0" y="120" fill="#8b2cf5" xml:space="preserve" textLength="310.8" lengthAdjust="spacingAndGlyphs" >  hardware [........................]</text>
+<text x="18.0" y="139" fill="#8b2cf5" xml:space="preserve" textLength="310.8" lengthAdjust="spacingAndGlyphs" >  tuning   [........................]</text>
+</g>
+<g class="f" style="animation-delay:1.60s">
+<text x="18.0" y="82" fill="#8b2cf5" xml:space="preserve" textLength="310.8" lengthAdjust="spacingAndGlyphs" >  drivers  [########################]</text>
+<text x="18.0" y="101" fill="#8b2cf5" xml:space="preserve" textLength="310.8" lengthAdjust="spacingAndGlyphs" >&gt; backup   [########................]</text>
+<text x="18.0" y="120" fill="#8b2cf5" xml:space="preserve" textLength="310.8" lengthAdjust="spacingAndGlyphs" >  hardware [........................]</text>
+<text x="18.0" y="139" fill="#8b2cf5" xml:space="preserve" textLength="310.8" lengthAdjust="spacingAndGlyphs" >  tuning   [........................]</text>
+</g>
+<g class="f" style="animation-delay:1.80s">
+<text x="18.0" y="82" fill="#8b2cf5" xml:space="preserve" textLength="310.8" lengthAdjust="spacingAndGlyphs" >  drivers  [########################]</text>
+<text x="18.0" y="101" fill="#8b2cf5" xml:space="preserve" textLength="310.8" lengthAdjust="spacingAndGlyphs" >&gt; backup   [############............]</text>
+<text x="18.0" y="120" fill="#8b2cf5" xml:space="preserve" textLength="310.8" lengthAdjust="spacingAndGlyphs" >  hardware [........................]</text>
+<text x="18.0" y="139" fill="#8b2cf5" xml:space="preserve" textLength="310.8" lengthAdjust="spacingAndGlyphs" >  tuning   [........................]</text>
+</g>
+<g class="f" style="animation-delay:2.00s">
+<text x="18.0" y="82" fill="#8b2cf5" xml:space="preserve" textLength="310.8" lengthAdjust="spacingAndGlyphs" >  drivers  [########################]</text>
+<text x="18.0" y="101" fill="#8b2cf5" xml:space="preserve" textLength="310.8" lengthAdjust="spacingAndGlyphs" >&gt; backup   [################........]</text>
+<text x="18.0" y="120" fill="#8b2cf5" xml:space="preserve" textLength="310.8" lengthAdjust="spacingAndGlyphs" >  hardware [........................]</text>
+<text x="18.0" y="139" fill="#8b2cf5" xml:space="preserve" textLength="310.8" lengthAdjust="spacingAndGlyphs" >  tuning   [........................]</text>
+</g>
+<g class="f" style="animation-delay:2.20s">
+<text x="18.0" y="82" fill="#8b2cf5" xml:space="preserve" textLength="310.8" lengthAdjust="spacingAndGlyphs" >  drivers  [########################]</text>
+<text x="18.0" y="101" fill="#8b2cf5" xml:space="preserve" textLength="310.8" lengthAdjust="spacingAndGlyphs" >&gt; backup   [####################....]</text>
+<text x="18.0" y="120" fill="#8b2cf5" xml:space="preserve" textLength="310.8" lengthAdjust="spacingAndGlyphs" >  hardware [........................]</text>
+<text x="18.0" y="139" fill="#8b2cf5" xml:space="preserve" textLength="310.8" lengthAdjust="spacingAndGlyphs" >  tuning   [........................]</text>
+</g>
+<g class="f" style="animation-delay:2.40s">
+<text x="18.0" y="82" fill="#8b2cf5" xml:space="preserve" textLength="310.8" lengthAdjust="spacingAndGlyphs" >  drivers  [########################]</text>
+<text x="18.0" y="101" fill="#8b2cf5" xml:space="preserve" textLength="310.8" lengthAdjust="spacingAndGlyphs" >  backup   [########################]</text>
+<text x="18.0" y="120" fill="#8b2cf5" xml:space="preserve" textLength="310.8" lengthAdjust="spacingAndGlyphs" >&gt; hardware [........................]</text>
+<text x="18.0" y="139" fill="#8b2cf5" xml:space="preserve" textLength="310.8" lengthAdjust="spacingAndGlyphs" >  tuning   [........................]</text>
+</g>
+<g class="f" style="animation-delay:2.60s">
+<text x="18.0" y="82" fill="#8b2cf5" xml:space="preserve" textLength="310.8" lengthAdjust="spacingAndGlyphs" >  drivers  [########################]</text>
+<text x="18.0" y="101" fill="#8b2cf5" xml:space="preserve" textLength="310.8" lengthAdjust="spacingAndGlyphs" >  backup   [########################]</text>
+<text x="18.0" y="120" fill="#8b2cf5" xml:space="preserve" textLength="310.8" lengthAdjust="spacingAndGlyphs" >&gt; hardware [####....................]</text>
+<text x="18.0" y="139" fill="#8b2cf5" xml:space="preserve" textLength="310.8" lengthAdjust="spacingAndGlyphs" >  tuning   [........................]</text>
+</g>
+<g class="f" style="animation-delay:2.80s">
+<text x="18.0" y="82" fill="#8b2cf5" xml:space="preserve" textLength="310.8" lengthAdjust="spacingAndGlyphs" >  drivers  [########################]</text>
+<text x="18.0" y="101" fill="#8b2cf5" xml:space="preserve" textLength="310.8" lengthAdjust="spacingAndGlyphs" >  backup   [########################]</text>
+<text x="18.0" y="120" fill="#8b2cf5" xml:space="preserve" textLength="310.8" lengthAdjust="spacingAndGlyphs" >&gt; hardware [########................]</text>
+<text x="18.0" y="139" fill="#8b2cf5" xml:space="preserve" textLength="310.8" lengthAdjust="spacingAndGlyphs" >  tuning   [........................]</text>
+</g>
+<g class="f" style="animation-delay:3.00s">
+<text x="18.0" y="82" fill="#8b2cf5" xml:space="preserve" textLength="310.8" lengthAdjust="spacingAndGlyphs" >  drivers  [########################]</text>
+<text x="18.0" y="101" fill="#8b2cf5" xml:space="preserve" textLength="310.8" lengthAdjust="spacingAndGlyphs" >  backup   [########################]</text>
+<text x="18.0" y="120" fill="#8b2cf5" xml:space="preserve" textLength="310.8" lengthAdjust="spacingAndGlyphs" >&gt; hardware [############............]</text>
+<text x="18.0" y="139" fill="#8b2cf5" xml:space="preserve" textLength="310.8" lengthAdjust="spacingAndGlyphs" >  tuning   [........................]</text>
+</g>
+<g class="f" style="animation-delay:3.20s">
+<text x="18.0" y="82" fill="#8b2cf5" xml:space="preserve" textLength="310.8" lengthAdjust="spacingAndGlyphs" >  drivers  [########################]</text>
+<text x="18.0" y="101" fill="#8b2cf5" xml:space="preserve" textLength="310.8" lengthAdjust="spacingAndGlyphs" >  backup   [########################]</text>
+<text x="18.0" y="120" fill="#8b2cf5" xml:space="preserve" textLength="310.8" lengthAdjust="spacingAndGlyphs" >&gt; hardware [################........]</text>
+<text x="18.0" y="139" fill="#8b2cf5" xml:space="preserve" textLength="310.8" lengthAdjust="spacingAndGlyphs" >  tuning   [........................]</text>
+</g>
+<g class="f" style="animation-delay:3.40s">
+<text x="18.0" y="82" fill="#8b2cf5" xml:space="preserve" textLength="310.8" lengthAdjust="spacingAndGlyphs" >  drivers  [########################]</text>
+<text x="18.0" y="101" fill="#8b2cf5" xml:space="preserve" textLength="310.8" lengthAdjust="spacingAndGlyphs" >  backup   [########################]</text>
+<text x="18.0" y="120" fill="#8b2cf5" xml:space="preserve" textLength="310.8" lengthAdjust="spacingAndGlyphs" >&gt; hardware [####################....]</text>
+<text x="18.0" y="139" fill="#8b2cf5" xml:space="preserve" textLength="310.8" lengthAdjust="spacingAndGlyphs" >  tuning   [........................]</text>
+</g>
+<g class="f" style="animation-delay:3.60s">
+<text x="18.0" y="82" fill="#8b2cf5" xml:space="preserve" textLength="310.8" lengthAdjust="spacingAndGlyphs" >  drivers  [########################]</text>
+<text x="18.0" y="101" fill="#8b2cf5" xml:space="preserve" textLength="310.8" lengthAdjust="spacingAndGlyphs" >  backup   [########################]</text>
+<text x="18.0" y="120" fill="#8b2cf5" xml:space="preserve" textLength="310.8" lengthAdjust="spacingAndGlyphs" >  hardware [########################]</text>
+<text x="18.0" y="139" fill="#8b2cf5" xml:space="preserve" textLength="310.8" lengthAdjust="spacingAndGlyphs" >&gt; tuning   [........................]</text>
+</g>
+<g class="f" style="animation-delay:3.80s">
+<text x="18.0" y="82" fill="#8b2cf5" xml:space="preserve" textLength="310.8" lengthAdjust="spacingAndGlyphs" >  drivers  [########################]</text>
+<text x="18.0" y="101" fill="#8b2cf5" xml:space="preserve" textLength="310.8" lengthAdjust="spacingAndGlyphs" >  backup   [########################]</text>
+<text x="18.0" y="120" fill="#8b2cf5" xml:space="preserve" textLength="310.8" lengthAdjust="spacingAndGlyphs" >  hardware [########################]</text>
+<text x="18.0" y="139" fill="#8b2cf5" xml:space="preserve" textLength="310.8" lengthAdjust="spacingAndGlyphs" >&gt; tuning   [####....................]</text>
+</g>
+<g class="f" style="animation-delay:4.00s">
+<text x="18.0" y="82" fill="#8b2cf5" xml:space="preserve" textLength="310.8" lengthAdjust="spacingAndGlyphs" >  drivers  [########################]</text>
+<text x="18.0" y="101" fill="#8b2cf5" xml:space="preserve" textLength="310.8" lengthAdjust="spacingAndGlyphs" >  backup   [########################]</text>
+<text x="18.0" y="120" fill="#8b2cf5" xml:space="preserve" textLength="310.8" lengthAdjust="spacingAndGlyphs" >  hardware [########################]</text>
+<text x="18.0" y="139" fill="#8b2cf5" xml:space="preserve" textLength="310.8" lengthAdjust="spacingAndGlyphs" >&gt; tuning   [########................]</text>
+</g>
+<g class="f" style="animation-delay:4.20s">
+<text x="18.0" y="82" fill="#8b2cf5" xml:space="preserve" textLength="310.8" lengthAdjust="spacingAndGlyphs" >  drivers  [########################]</text>
+<text x="18.0" y="101" fill="#8b2cf5" xml:space="preserve" textLength="310.8" lengthAdjust="spacingAndGlyphs" >  backup   [########################]</text>
+<text x="18.0" y="120" fill="#8b2cf5" xml:space="preserve" textLength="310.8" lengthAdjust="spacingAndGlyphs" >  hardware [########################]</text>
+<text x="18.0" y="139" fill="#8b2cf5" xml:space="preserve" textLength="310.8" lengthAdjust="spacingAndGlyphs" >&gt; tuning   [############............]</text>
+</g>
+<g class="f" style="animation-delay:4.40s">
+<text x="18.0" y="82" fill="#8b2cf5" xml:space="preserve" textLength="310.8" lengthAdjust="spacingAndGlyphs" >  drivers  [########################]</text>
+<text x="18.0" y="101" fill="#8b2cf5" xml:space="preserve" textLength="310.8" lengthAdjust="spacingAndGlyphs" >  backup   [########################]</text>
+<text x="18.0" y="120" fill="#8b2cf5" xml:space="preserve" textLength="310.8" lengthAdjust="spacingAndGlyphs" >  hardware [########################]</text>
+<text x="18.0" y="139" fill="#8b2cf5" xml:space="preserve" textLength="310.8" lengthAdjust="spacingAndGlyphs" >&gt; tuning   [################........]</text>
+</g>
+<g class="f" style="animation-delay:4.60s">
+<text x="18.0" y="82" fill="#8b2cf5" xml:space="preserve" textLength="310.8" lengthAdjust="spacingAndGlyphs" >  drivers  [########################]</text>
+<text x="18.0" y="101" fill="#8b2cf5" xml:space="preserve" textLength="310.8" lengthAdjust="spacingAndGlyphs" >  backup   [########################]</text>
+<text x="18.0" y="120" fill="#8b2cf5" xml:space="preserve" textLength="310.8" lengthAdjust="spacingAndGlyphs" >  hardware [########################]</text>
+<text x="18.0" y="139" fill="#8b2cf5" xml:space="preserve" textLength="310.8" lengthAdjust="spacingAndGlyphs" >&gt; tuning   [####################....]</text>
+</g>
+<text x="18.0" y="174" fill="#655d7a" xml:space="preserve" textLength="226.8" lengthAdjust="spacingAndGlyphs" >C# / HARDWARE / DIAGNOSTICS</text>
+</svg>
